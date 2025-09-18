@@ -43,6 +43,12 @@
     if(isset($_POST['submit'])){
         include "koneksi.php";
 
+        $nisn =  mysqli_real_escape_string($koneksi, $_POST['nisn']);
+        $nama =  mysqli_real_escape_string($koneksi, $_POST['nama']);
+        $jk =  mysqli_real_escape_string($koneksi, $_POST['jk']);
+        $alamat =  mysqli_real_escape_string($koneksi, $_POST['alamat']);
+        $nohp =  mysqli_real_escape_string($koneksi, $_POST['nohp']);
+
         $nisn = $_POST['nisn'];
         $nama = $_POST['nama'];
         $jk = $_POST['jk'];
